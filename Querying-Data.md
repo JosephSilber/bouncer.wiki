@@ -1,9 +1,3 @@
-Get users without roles.
-
-```php
-$users = User::doesntHave('roles')->get();
-```
-
 Get users with ability
 
 ```php
