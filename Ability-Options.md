@@ -1,0 +1,1 @@
+Options may be set on Abilities via the `getOptionsAttribute()` and `setOptionsAttribute()` methods.  These methods are currently not well understood and need better documentation.
