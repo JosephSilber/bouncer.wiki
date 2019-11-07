@@ -12,6 +12,10 @@ Bouncer::disallow($user)->to('delete', $post);
 Bouncer::allow('admin')->to('ban-users');
 Bouncer::disallow('admin')->to('ban-users');
 
+Bouncer::sync($user)->roles(['admin', 0, 1]);
+Bouncer::sync($user)->abilities(['ban-users', 0, 1]);
+Bouncer::sync($role)->abilities(['edit', 'delete', 20]);
+
 Bouncer::assign('admin')->to($user);
 Bouncer::retract('admin')->from($user);
 
