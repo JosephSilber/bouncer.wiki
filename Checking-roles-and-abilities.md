@@ -69,8 +69,8 @@ Authorizing users is handled directly at [Laravel's `Gate`](http://laravel.com/d
 For convenience, the bouncer class provides two passthrough methods:
 
 ```php
-Bouncer::allows($ability);
-Bouncer::denies($ability);
+Bouncer::can($ability);
+Bouncer::cannot($ability);
 ```
 
 These call directly into the `Gate` class.
